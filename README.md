@@ -11,3 +11,7 @@ Se l’applicazione supporta il controllo degli aggiornamenti, puoi cercare nuov
 ## Pubblicare una versione
 
 Crea una release con un tag nel formato `nome-app-v1.2.3` e allega i pacchetti e le eventuali firme. Per le applicazioni che usano un manifest di aggiornamento, pubblicalo in `updates/nome-app/latest.json` dopo aver caricato i pacchetti.
+
+## Conservazione delle release
+
+Per ogni applicazione, mantieni disponibili solo le **due release pubblicate più recenti**. Dopo aver pubblicato una nuova versione, elimina le release precedenti e i relativi allegati per liberare spazio. Conserva i tag Git.
