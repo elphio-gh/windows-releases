@@ -14,4 +14,4 @@ Crea una release con un tag nel formato `nome-app-v1.2.3` e allega i pacchetti e
 
 ## Conservazione delle release
 
-Per ogni applicazione, mantieni disponibili solo le **due release pubblicate più recenti**. Dopo aver pubblicato una nuova versione, elimina le release precedenti e i relativi allegati per liberare spazio. Conserva i tag Git.
+Per ogni applicazione, mantieni disponibili solo le **due release pubblicate più recenti**. Dopo aver pubblicato una nuova versione, elimina le release più vecchie delle ultime due, insieme ai relativi allegati, per liberare spazio. Conserva i tag Git.
